@@ -1,0 +1,19 @@
+# Secrets / config (added in later slices)
+GoogleService-Info.plist
+*.p8
+
+# Node / Cloud Functions (added in Slice 4)
+functions/node_modules/
+functions/lib/
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+.swiftpm/
+
+# macOS
+.DS_Store
