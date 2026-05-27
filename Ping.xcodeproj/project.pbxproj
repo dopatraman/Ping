@@ -7,14 +7,22 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1EA261B1B779D13497860CFA /* SessionStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECB8D25B2EE1B531724EAC9B /* SessionStoreTests.swift */; };
 		259804C7D35D15280E7A54D0 /* PingType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FDAF4C9DB320BAE5BD146FB /* PingType.swift */; };
 		26C57B77BA7A0B77B0B6AB11 /* PingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7DD9D4337004D4575FF0FC3 /* PingApp.swift */; };
+		32C4B073C5F850DAAF470894 /* Email.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D6223A641CB941C70276BDF /* Email.swift */; };
 		3B5B70A4D0975765514175C6 /* MainViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C3E005AE9546C224FCFABE2 /* MainViewModelTests.swift */; };
 		443CA51BD1ED051C990FCDDA /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071597B1784867465FBBEABA /* Haptics.swift */; };
 		507E6DC3330A031C4A1B6B33 /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EDEC8D8E7B7509172813315 /* MainViewModel.swift */; };
+		61727D43F3D8E84C30DFF693 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 160E6AEA86FC94E76BE6F18A /* AppViewModel.swift */; };
 		69EBD1D7AEB9078B2F68866C /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7115C076DD6B4098B73D1A97 /* MainView.swift */; };
+		6C60AF9A476E8D97CA99ACA2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04ED61353C46885E01BCA72C /* RootView.swift */; };
 		7E1B4AE65DEFAFF5670BD5A9 /* PingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31EE79AA20FC9E37CCFAC8B3 /* PingUITests.swift */; };
+		886D8B4403C680A12E1147AD /* EmailTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4F295013D45DFAEA137A4F7 /* EmailTests.swift */; };
+		C51499038C51F306E632530E /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C18DF810665A15958AE4F0 /* SessionStore.swift */; };
 		C9BCA0A46BC4B85F4AD84EB2 /* PingTypeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82CA0BF8648C7F096C523F3A /* PingTypeTests.swift */; };
+		CA685229D6A50A43C078F21C /* EmailLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 319ED282922142E967428D24 /* EmailLoginView.swift */; };
+		D71BB791CD6190A5DE1F4D14 /* AppViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68AECD171EADF475F2E25217 /* AppViewModelTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -35,16 +43,24 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		04ED61353C46885E01BCA72C /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		071597B1784867465FBBEABA /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
 		0EDEC8D8E7B7509172813315 /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		160E6AEA86FC94E76BE6F18A /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
 		2FDAF4C9DB320BAE5BD146FB /* PingType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingType.swift; sourceTree = "<group>"; };
+		319ED282922142E967428D24 /* EmailLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailLoginView.swift; sourceTree = "<group>"; };
 		31EE79AA20FC9E37CCFAC8B3 /* PingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingUITests.swift; sourceTree = "<group>"; };
+		68AECD171EADF475F2E25217 /* AppViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModelTests.swift; sourceTree = "<group>"; };
 		6C3E005AE9546C224FCFABE2 /* MainViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModelTests.swift; sourceTree = "<group>"; };
 		7115C076DD6B4098B73D1A97 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
 		82CA0BF8648C7F096C523F3A /* PingTypeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingTypeTests.swift; sourceTree = "<group>"; };
 		982866D64B1FD3C9C3E0ACDB /* PingTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D6223A641CB941C70276BDF /* Email.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Email.swift; sourceTree = "<group>"; };
+		A7C18DF810665A15958AE4F0 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		C4F295013D45DFAEA137A4F7 /* EmailTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailTests.swift; sourceTree = "<group>"; };
 		DB4BE060956FB1ACEAC2591B /* Ping.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Ping.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E63738AABAFE2D6A1BAC336B /* PingUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECB8D25B2EE1B531724EAC9B /* SessionStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStoreTests.swift; sourceTree = "<group>"; };
 		F7DD9D4337004D4575FF0FC3 /* PingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -52,6 +68,7 @@
 		11B1E81A7576D9DD3EC215BD /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				9D6223A641CB941C70276BDF /* Email.swift */,
 				2FDAF4C9DB320BAE5BD146FB /* PingType.swift */,
 			);
 			path = Models;
@@ -63,6 +80,7 @@
 				071597B1784867465FBBEABA /* Haptics.swift */,
 				F7DD9D4337004D4575FF0FC3 /* PingApp.swift */,
 				11B1E81A7576D9DD3EC215BD /* Models */,
+				4720F875109F02C735FE2CCD /* Services */,
 				313BFAE80801C7E45C48205A /* ViewModels */,
 				8DD838720D39779C3CF25D7F /* Views */,
 			);
@@ -72,15 +90,26 @@
 		313BFAE80801C7E45C48205A /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
+				160E6AEA86FC94E76BE6F18A /* AppViewModel.swift */,
 				0EDEC8D8E7B7509172813315 /* MainViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
 		};
+		4720F875109F02C735FE2CCD /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A7C18DF810665A15958AE4F0 /* SessionStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
 		8DD838720D39779C3CF25D7F /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				319ED282922142E967428D24 /* EmailLoginView.swift */,
 				7115C076DD6B4098B73D1A97 /* MainView.swift */,
+				04ED61353C46885E01BCA72C /* RootView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -116,8 +145,11 @@
 		E210A10C0F07BE54CD148FC4 /* PingTests */ = {
 			isa = PBXGroup;
 			children = (
+				68AECD171EADF475F2E25217 /* AppViewModelTests.swift */,
+				C4F295013D45DFAEA137A4F7 /* EmailTests.swift */,
 				6C3E005AE9546C224FCFABE2 /* MainViewModelTests.swift */,
 				82CA0BF8648C7F096C523F3A /* PingTypeTests.swift */,
+				ECB8D25B2EE1B531724EAC9B /* SessionStoreTests.swift */,
 			);
 			path = PingTests;
 			sourceTree = "<group>";
@@ -228,8 +260,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D71BB791CD6190A5DE1F4D14 /* AppViewModelTests.swift in Sources */,
+				886D8B4403C680A12E1147AD /* EmailTests.swift in Sources */,
 				3B5B70A4D0975765514175C6 /* MainViewModelTests.swift in Sources */,
 				C9BCA0A46BC4B85F4AD84EB2 /* PingTypeTests.swift in Sources */,
+				1EA261B1B779D13497860CFA /* SessionStoreTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -237,11 +272,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				61727D43F3D8E84C30DFF693 /* AppViewModel.swift in Sources */,
+				32C4B073C5F850DAAF470894 /* Email.swift in Sources */,
+				CA685229D6A50A43C078F21C /* EmailLoginView.swift in Sources */,
 				443CA51BD1ED051C990FCDDA /* Haptics.swift in Sources */,
 				69EBD1D7AEB9078B2F68866C /* MainView.swift in Sources */,
 				507E6DC3330A031C4A1B6B33 /* MainViewModel.swift in Sources */,
 				26C57B77BA7A0B77B0B6AB11 /* PingApp.swift in Sources */,
 				259804C7D35D15280E7A54D0 /* PingType.swift in Sources */,
+				6C60AF9A476E8D97CA99ACA2 /* RootView.swift in Sources */,
+				C51499038C51F306E632530E /* SessionStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
