@@ -5,6 +5,9 @@ import SwiftUI
 struct MainView: View {
     @StateObject private var model = MainViewModel()
 
+    /// Clears the stored email and returns to the login screen.
+    var onChangeEmail: () -> Void = {}
+
     var body: some View {
         ZStack {
             Color(.systemBackground).ignoresSafeArea()
@@ -14,6 +17,16 @@ struct MainView: View {
                 heroButton
             }
             .padding()
+        }
+        .overlay(alignment: .topTrailing) {
+            Button(action: onChangeEmail) {
+                Image(systemName: "gearshape")
+                    .font(.title3)
+            }
+            .foregroundStyle(.secondary)
+            .padding()
+            .accessibilityIdentifier("changeEmailButton")
+            .accessibilityLabel("Change email")
         }
         .fontDesign(.rounded)
     }
